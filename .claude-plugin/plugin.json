@@ -1,0 +1,9 @@
+{
+  "name": "seshat",
+  "description": "Install and run Seshat: proofs and refutations of mathematical statements, certified by Lean, under a budget.",
+  "author": { "name": "Kyllian de Vos", "url": "https://github.com/Kdevos12" },
+  "homepage": "https://seshat-agent.vercel.app/agents/",
+  "repository": "https://github.com/Kdevos12/seshat-skill",
+  "license": "Apache-2.0",
+  "keywords": ["mathematics", "lean", "theorem-proving", "formal-verification"]
+}

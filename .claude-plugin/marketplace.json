@@ -1,0 +1,12 @@
+{
+  "name": "seshat",
+  "description": "The Seshat skill: proofs and refutations certified by Lean, under a budget.",
+  "owner": { "name": "Kyllian de Vos" },
+  "plugins": [
+    {
+      "name": "seshat",
+      "source": "./",
+      "description": "Install and run Seshat from a conversation: agree on a statement, launch a run, read the certified result."
+    }
+  ]
+}
